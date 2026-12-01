@@ -7,4 +7,4 @@ nav_order: 5
 description: Curriculum vitae of Arica Schuett.
 ---
 
-<a href="{{ '/assets/pdf/Schuett_CV_26%20(1).pdf' | relative_url }}" target="_blank">Download my CV (PDF)</a>
+<a href="{{ '/assets/pdf/Schuett_CV_26%20(2).pdf' | relative_url }}" target="_blank">Download my CV (PDF)</a>
